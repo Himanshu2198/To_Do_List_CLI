@@ -1,0 +1,10 @@
+[
+  {
+    "task": "Buy groceries",
+    "done": false
+  },
+  {
+    "task": "Learn Python",
+    "done": false
+  }
+]
